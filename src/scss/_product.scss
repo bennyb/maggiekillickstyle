@@ -1,0 +1,122 @@
+@use "variables" as v;
+
+.product-hero {
+  display: grid;
+  align-items: center;
+  background: v.$page-paper;
+  grid-template-columns: 7.9% 28.8% 3.3% 38.45% 2.95% 18.6%;
+  padding-block: 3.9cqi 3.7cqi;
+
+  > * {
+    min-width: 0;
+  }
+}
+
+.product-hero__summary {
+  grid-column: 2;
+
+  h1 {
+    color: inherit;
+  }
+
+  .page-lead {
+    margin: 1.8cqi 0;
+  }
+}
+
+.product-hero__photo {
+  grid-column: 4;
+  width: 100%;
+  height: auto;
+  margin: 0;
+}
+
+.product-hero > .photo-gallery {
+  grid-column: 6;
+  transform: translateY(1.5cqi);
+}
+
+.product-order {
+  margin-top: 1.8cqi;
+
+  fieldset, legend {
+    padding: 0;
+    border: 0;
+    margin: 0;
+    min-width: 0;
+  }
+}
+
+.product-order__sizes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: max(10px, 1.25cqi);
+  margin-block: max(10px, 0.9cqi) 1.2cqi;
+
+  label {
+    position: relative;
+    cursor: pointer;
+  }
+
+  input[type="radio"] {
+    box-sizing: border-box;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
+    cursor: pointer;
+  }
+
+  span {
+    box-sizing: border-box;
+    width: max(48px, 5cqi);
+    aspect-ratio: 1;
+    display: grid;
+    place-items: center;
+    border: 1px solid #555;
+    font-weight: bold;
+  }
+
+  input:hover + span {
+    border-color: v.$page-accent;
+    color: v.$page-accent;
+  }
+
+  input:checked + span {
+    color: white;
+    background: #161616;
+    border-color: #161616;
+  }
+
+  input:focus-visible + span {
+    outline: 2px solid v.$page-accent;
+    outline-offset: 3px;
+  }
+}
+
+.product-order__price {
+  font: clamp(32px, 2.96cqi, 50px)/1.1 v.$page-serif;
+}
+
+p.product-order__price {
+  margin: 1.6cqi 0 1.9cqi;
+}
+
+.product-order__status:not(:empty) {
+  margin-top: 1em;
+}
+
+@container (max-width: 760px) {
+  .product-hero {
+    grid-template-columns: 1.6fr 1fr;
+    padding: 32px 6%;
+    gap: 24px;
+  }
+
+  .product-hero__summary { grid-column: 1 / -1; }
+  .product-hero__summary .page-lead { margin: 18px 0; }
+  .product-hero__photo { grid-column: 1; }
+  .product-hero > .photo-gallery { grid-column: 2; transform: none; }
+}

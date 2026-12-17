@@ -46,8 +46,21 @@ function snapshot(nodes) {
   return { ordered, components };
 }
 
+// These class names and prefixes are absent from the recovered stylesheets.
+const componentClass = /\.(?:page-|photo-|product-|feature-list\b)/;
+function isComponentRule(node) {
+  if (node.type === "atrule" && ["media", "container"].includes(node.name)) {
+    return node.nodes.every(isComponentRule);
+  }
+  return node.type === "rule" && node.selectors.every(selector => componentClass.test(selector));
+}
+
 const expected = snapshot([...rules(normalize), ...rules(original), ...inline]);
 const built = rules(output);
-assert.deepEqual(snapshot(built), expected, "CSS differs from the recovered stylesheets and template styles");
+for (const selector of [".page-v2", ".page-button", ".photo-gallery__slides", ".product-order"]) {
+  assert.ok(built.some(node => node.selectors?.includes(selector)), "Missing standalone selector " + selector);
+}
+const legacy = built.filter(node => !isComponentRule(node));
+assert.deepEqual(snapshot(legacy), expected, "CSS differs from the recovered stylesheets and template styles");
 assert.deepEqual(rules(minified).map(String), built.map(String), "Minified CSS differs from main.css");
 console.log("Both CSS builds include the recovered template styles. Verified %d asset URLs.", assets.size);

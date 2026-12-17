@@ -1,0 +1,138 @@
+<div class="page-v2" id="william">
+  <section class="product-hero" aria-labelledby="william-title">
+    <div class="product-hero__summary">
+      <h1 id="william-title">William</h1>
+      <p class="page-lead">William is a stunning white shirt crafted from premium cotton. Distinctive in its design, its signature red touch makes this shirt ‘the one’ every stylish woman needs.</p>
+      <p class="page-label">Colour: White</p>
+
+      <form class="product-order" id="william-order">
+        <fieldset>
+          <legend class="page-label">Select size:</legend>
+          <!-- Add the corresponding Stripe Payment Link to each data-stripe-url. -->
+          <div class="product-order__sizes">
+            <label><input type="radio" name="size" value="S" data-stripe-url="" required><span>S</span></label>
+            <label><input type="radio" name="size" value="M" data-stripe-url="" required><span>M</span></label>
+            <label><input type="radio" name="size" value="L" data-stripe-url="" required><span>L</span></label>
+          </div>
+        </fieldset>
+        <a class="page-link" href="#william-measurements">Size guide</a>
+        <p class="product-order__price">£145</p>
+        <button class="page-button" type="submit">Buy William</button>
+        <p class="product-order__status" role="status"></p>
+      </form>
+    </div>
+
+    <img class="product-hero__photo" src="/css/img/william/william-hero.png" width="422" height="531" alt="A woman in William reading Style News in a director’s chair" fetchpriority="high">
+
+    <div class="photo-gallery" role="group" aria-label="William shirt photos">
+      <div class="photo-gallery__slides">
+        <img src="/css/img/william/william-story.jpg" width="738" height="870" alt="William worn with black trousers and heels" hidden>
+        <img src="/css/img/william/william-shirt.jpg" width="735" height="974" alt="The white William shirt on a hanger">
+        <img class="photo-zoom-top" src="/css/img/william/william-shirt.jpg" width="735" height="974" alt="Classic point collar" hidden>
+        <img class="photo-zoom-bottom-left" src="/css/img/william/william-shirt.jpg" width="735" height="974" alt="Long button cuff" hidden>
+        <img class="photo-zoom-bottom" src="/css/img/william/william-shirt.jpg" width="735" height="974" alt="Curved dipped hem" hidden>
+      </div>
+    </div>
+  </section>
+
+  <section class="page-story" aria-labelledby="william-story">
+    <div>
+      <p class="page-label">Introducing William</p>
+      <h2 id="william-story"><span class="page-story__headline">Breaking News</span> Maggie creates<br> the <em>perfect</em><br> white shirt.</h2>
+      <p class="page-lead">You don’t need more. You need the right one.</p>
+      <p>I vividly remember the first stylish white shirt I wore. I was 16, it was oversized, with large cuffs and a straight point collar. The moment I put it on I felt cool and confident (neither of which I was at 16)! That shirt was borrowed from my amazing Dad, William Terence Mernin. I’ve never forgotten that feeling and my hope is that everyone who wears this shirt feels the same.</p>
+    </div>
+    <img src="/css/img/william/william-story.jpg" width="738" height="870" alt="Maggie’s white shirt styled with tailored trousers and heels" loading="lazy">
+  </section>
+
+  <section class="page-panel" aria-labelledby="william-one">
+    <div>
+      <p class="page-label">The One</p>
+      <h2 id="william-one">What makes<br> <em>William</em> “The<br> One”?</h2>
+    </div>
+    <div>
+      <p>There are so many white shirts to choose from. I should know — I own most of them! Yet, many women struggle to find one they truly love. I listened to all their frustrations and set out to design ‘the one’.</p>
+      <ul class="feature-list">
+        <li>One that is easy to iron.</li>
+        <li>One with the chest button in exactly the right place.</li>
+        <li>One that feels cool and effortlessly androgynous without ever becoming shapeless.</li>
+        <li>One with beautifully generous cuffs and a crisp, straight-point collar.</li>
+        <li>One that’s fairly priced at £145 for the design and quality that lasts.</li>
+      </ul>
+      <p>And, of course, there’s a nod to MKS because I want every woman who wears it to remember just how fabulous she is.</p>
+    </div>
+  </section>
+
+  <section class="page-feature" id="william-details" aria-labelledby="william-detail-title">
+    <div class="photo-gallery photo-gallery--landscape" role="group" aria-label="Shirt detail photos">
+      <div class="photo-gallery__slides">
+        <img class="photo-zoom-top" src="/css/img/william/william-shirt.jpg" width="735" height="974" alt="Crisp cotton point collar and William label" loading="lazy">
+        <img class="photo-zoom-bottom-left" src="/css/img/william/william-shirt.jpg" width="735" height="974" alt="Detail of the sleeve and button cuff" loading="lazy" hidden>
+        <img class="photo-zoom-bottom" src="/css/img/william/william-shirt.jpg" width="735" height="974" alt="The dipped hem and button placket" loading="lazy" hidden>
+      </div>
+    </div>
+    <div>
+      <p class="page-label">Designed with intention</p>
+      <h2 id="william-detail-title">The Devil is in<br> <em>The Detail</em></h2>
+      <p>William is a white shirt crafted from premium cotton with a classic point collar. Long sleeves with exaggerated cuffs and signature red loop complete this distinctive design.</p>
+      <ul class="feature-list">
+        <li>Premium cotton</li>
+        <li>Classic point collar</li>
+        <li>Boyfriend design with dipped hem</li>
+        <li>Long sleeve with long button cuffs</li>
+        <li>Red signature MKS back loop</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="page-panel page-panel--wide" aria-labelledby="william-info-title">
+    <div>
+      <p class="page-label">Product information</p>
+      <h2 id="william-info-title">Everything you<br> need to know.</h2>
+      <p class="page-lead">Simple, considered details — just as they should be.</p>
+    </div>
+    <div class="page-accordion">
+      <details id="william-measurements" open>
+        <summary>Size &amp; measurements</summary>
+        <table aria-label="William shirt measurements in centimetres">
+          <thead>
+            <tr><td></td><th scope="col">S</th><th scope="col">M</th><th scope="col">L</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">½ Chest width</th><td>55 cm</td><td>57.5 cm</td><td>60 cm</td></tr>
+            <tr><th scope="row">½ Hem width</th><td>57 cm</td><td>59.5 cm</td><td>62 cm</td></tr>
+            <tr><th scope="row">Centre back length</th><td>80 cm</td><td>81 cm</td><td>82 cm</td></tr>
+            <tr><th scope="row">Sleeve length</th><td>62.57 cm</td><td>63 cm</td><td>63.5 cm</td></tr>
+          </tbody>
+        </table>
+      </details>
+      <details>
+        <summary>Description</summary>
+        <p>A white cotton shirt with a boyfriend fit, a dipped hem, a straight-point collar, long button cuffs and a signature red MKS back loop.</p>
+      </details>
+      <details>
+        <summary>Care &amp; fabric</summary>
+        <p>Premium cotton. Follow the care instructions on the garment label.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="page-cta" aria-labelledby="william-closing-title">
+    <p class="page-label">William</p>
+    <h2 id="william-closing-title">You don’t need more.<br> You need <em>the right one.</em></h2>
+    <a class="page-button" href="#william-order">Buy William</a>
+  </section>
+
+  <section class="page-profile" id="william-maggie" aria-labelledby="william-designer-title">
+    <!-- Replace this placeholder with Maggie’s portrait when ready. -->
+    <div class="page-profile__portrait" aria-hidden="true"><span>Portrait of Maggie</span></div>
+    <div>
+      <p class="page-label">About the designer</p>
+      <h2 id="william-designer-title">Maggie Killick</h2>
+      <p class="page-lead">“Designing pieces to do this is a dream come true.”</p>
+      <p>From an early age I remember loving clothes, the sheer joy of “dressing up”. By the age of 16 I had developed a style, not that I knew it at the time. This style, despite evolving, remains true today: red lipstick and a man’s cuffed white shirt and suit jacket — both borrowed from my amazing Dad, William Terence Mernin.</p>
+      <p>Later in life I grew to understand what clothing could do for me: giving me the confidence I needed, improving my posture and shape and above all putting a huge smile on my face.</p>
+      <p>Fast forward to today and I feel privileged to work with incredible men and women to help them find their style and in turn develop a personal brand that is true to them and gives them the extra confidence we all need in this life.</p>
+    </div>
+  </section>
+</div>

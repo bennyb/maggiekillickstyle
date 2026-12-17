@@ -4,15 +4,15 @@ $rule: #888;
 
 // Only full pages opt into the wider layout and clear the fixed header.
 body:has(#wrapper > .page-v2) {
-  background: white;
+  // background: white;
 }
 
 #wrapper:has(> .page-v2) {
-  max-width: clamp(v.$page-width, 88.18%, 1693px);
+  // max-width: clamp(v.$page-width, 88.18%, 1693px);
 }
 
 #wrapper > .page-v2 {
-  margin: 118px auto 55px;
+  margin: 118px auto 0;
 
   @media (max-width: 760px) {
     margin: 106px auto 0;
@@ -162,6 +162,7 @@ body:has(#wrapper > .page-v2) {
   min-height: 39.58cqi;
   padding: 5.1cqi 11.3cqi 4cqi 13cqi;
   grid-template-columns: 1fr 37.4cqi;
+  column-gap: 3cqi;
 
   > :first-child {
     align-self: start;

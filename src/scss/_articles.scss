@@ -1,0 +1,354 @@
+@use "variables" as v;
+@use "mixins";
+
+.faqvideo {
+  width: 100%;
+  padding-bottom: 56.25%;
+  background: #000000;
+  position: relative;
+  z-index: 10;
+  display: none;
+
+  iframe {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    left: 0;
+  }
+}
+
+article {
+  background: v.$panel;
+  box-sizing: border-box;
+  position: relative;
+  margin-bottom: 1em;
+  float: left;
+  width: 100%;
+
+  &.clickable .copy {
+    cursor: pointer;
+  }
+
+  img {
+    float: left;
+    width: 25%;
+  }
+
+  h2 {
+    font-size: v.$small;
+    font-family: v.$body-font;
+    font-weight: bold;
+    margin-bottom: 10px;
+
+    .clothinglineBg & {
+      color: v.$red;
+    }
+  }
+
+  .copy {
+    float: right;
+    width: 75%;
+    padding: 5%;
+    box-sizing: border-box;
+
+    p:first-child {
+      margin: 0;
+    }
+  }
+
+  .price {
+    position: absolute;
+    right: 0;
+    top: 0;
+    font-size: v.$regular;
+    font-weight: 400;
+    font-family: Arial;
+    margin-right: 10px;
+  }
+
+  .buttons {
+    width: 75%;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+  }
+
+  .service_btn, .testimonial_btn {
+    background: v.$red;
+    padding: 5px 0;
+    font-weight: bold;
+    color: #ffffff;
+    width: 100%;
+    display: block;
+    text-align: center;
+
+    &:hover {
+      text-decoration: none;
+      opacity: 0.8;
+    }
+  }
+
+  .testimonial_btn {
+    border-bottom: 1px solid #000000;
+  }
+
+  &.faq {
+    max-height: none;
+
+    &:hover {
+      background: v.$panel-hover;
+      cursor: pointer;
+    }
+
+    .copy {
+      position: absolute;
+      left: 25%;
+      height: 100%;
+      padding: 0;
+
+      h2 {
+        padding: 0 7.29167%;
+        @include mixins.vertical-align;
+      }
+    }
+
+    .play {
+      position: relative;
+      width: 25%;
+      float: left;
+
+      img {
+        width: 100%;
+      }
+
+      &:after {
+        content: " ";
+        display: block;
+        width: 100%;
+        height: 100%;
+        background: url("/css/img/play.svg") no-repeat center;
+        background-size: 35.45166666%;
+        position: absolute;
+        z-index: 2;
+      }
+    }
+
+    &:hover .play:after, &.active .play:after {
+      background-image: url("/css/img/play-over.svg");
+    }
+  }
+
+  &.blog {
+    max-height: none;
+    cursor: pointer;
+
+    h1 {
+      font-family: v.$body-font;
+      font-size: 1em;
+      font-weight: 700;
+      text-align: left;
+      color: #000000;
+      margin: 1% 0 !important;
+    }
+
+    .date {
+      color: v.$red;
+    }
+
+    .blogContent {
+      display: none;
+      clear: both;
+      padding: 5%;
+      border-top: 1px solid v.$grey;
+
+      h1 {
+        font-size: v.$medium;
+        text-align: center;
+        margin: 5% 0;
+      }
+    }
+  }
+
+  &.small {
+    float: left;
+    width: 50%;
+    margin-bottom: 0;
+    max-height: 400px;
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      display: block;
+      background: black;
+    }
+  }
+
+  &.testimonial .copy, &.item .copy {
+    width: 75%;
+
+    p:first-child {
+      margin-bottom: 10px;
+    }
+  }
+
+  &.item {
+    background: none;
+
+    .copy {
+      background: v.$panel;
+      padding: 3.2538% 9.21909% 18.43818% 3.2538%;
+
+      &.vimeo {
+        padding: 0;
+        padding-bottom: 42.25%;
+        background: #000000;
+        position: relative;
+        z-index: 10;
+
+        iframe {
+          width: 100%;
+          height: 100%;
+          position: absolute;
+          left: 0;
+        }
+      }
+
+      &.valign {
+        display: table;
+
+        p:first-child {
+          display: table-cell;
+          vertical-align: middle;
+        }
+      }
+    }
+
+    .detail_info {
+      background: v.$red;
+      color: #fff;
+      position: absolute;
+      top: 0;
+      padding: 0.5%;
+      line-height: 1em;
+
+      a, a:hover, a:visited {
+        line-height: 1.429em;
+        color: #ffffff;
+        margin-left: 10px;
+        float: left;
+
+        &:first-child {
+          margin-left: 0;
+        }
+
+        svg {
+          float: left;
+          margin-right: 5px;
+        }
+      }
+    }
+
+    .contactInfo {
+      color: v.$red;
+      font-size: v.$small;
+      font-weight: bold;
+      line-height: 1.5;
+      margin-top: 1.5em;
+
+      a, a:hover, a:visited {
+        color: v.$red;
+      }
+
+      span, .ic-chat-bubble {
+        padding: 0 1% 0 0;
+        vertical-align: middle;
+        width: 1em;
+        text-align: center;
+        display: inline-block;
+
+        &.icon-phone {
+          padding-left: 0;
+          vertical-align: middle;
+        }
+      }
+    }
+  }
+
+  h3 {
+    float: left;
+    background: v.$red;
+    width: 25%;
+    font-size: v.$medium;
+    text-transform: uppercase;
+    color: #ffffff;
+    height: 100%;
+    text-align: center;
+    position: absolute;
+
+    span {
+      width: 96%;
+      @include mixins.vertical-align;
+      left: 0;
+      padding: 0 2%;
+    }
+  }
+
+  &.item h3 {
+    font-size: v.$small;
+    text-transform: none;
+
+    span {
+      width: 70%;
+      padding: 0 15%;
+      text-align: left;
+    }
+  }
+
+  &:nth-child(odd) h3 {
+    background-color: v.$grey;
+  }
+
+  &.blogArticle {
+    background: none;
+
+    .header_img {
+      display: none;
+    }
+
+    h1 {
+      font-size: v.$small;
+      font-family: v.$body-font;
+      font-weight: bold;
+      margin-bottom: 10px;
+      color: #000000;
+      text-align: left;
+    }
+
+    .copy {
+      background: v.$panel;
+      padding: 10% 3.2538%;
+      width: 100%;
+
+      .social {
+        position: absolute;
+        top: 0.5%;
+        right: 5%;
+      }
+
+      .social_bottom {
+        position: absolute;
+        bottom: 0.5%;
+        left: 3.2538%;
+      }
+
+      img {
+        width: 100%;
+        padding-bottom: 10px;
+      }
+
+      a img {
+        padding: 0;
+      }
+    }
+  }
+}

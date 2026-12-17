@@ -1,0 +1,72 @@
+@use "variables" as v;
+
+#wrapper .gallery {
+  margin-top: 2%;
+  display: inline-block;
+  width: 100%;
+
+  > img, > a {
+    display: inline-block;
+    width: 48%;
+    margin-right: 2%;
+    border: solid 1px v.$border;
+    padding-bottom: 0;
+    margin-bottom: 5px;
+    box-sizing: border-box;
+
+    &:nth-child(even) {
+      margin-right: 0;
+    }
+  }
+
+  + .gallery {
+    margin-top: 0;
+  }
+
+  span {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 15px;
+  }
+
+  &.treble img {
+    width: 31%;
+    margin-right: 2%;
+  }
+
+  &.treble img:nth-child(even), &.treble a:nth-child(even) img {
+    margin-right: 2%;
+  }
+
+  &.treble img:nth-child(3n+3), &.treble a:nth-child(3n+3) img {
+    margin-right: 0;
+  }
+
+  &.treble > div, &.treble > a {
+    width: 31%;
+    margin-right: 2%;
+    float: left;
+    text-align: center;
+
+    img {
+      width: 100%;
+    }
+
+    &:nth-child(even) {
+      margin-right: 2%;
+    }
+
+    &:nth-child(3n+3) {
+      margin-right: 0;
+    }
+  }
+
+  &.title_right > div {
+    width: 100%;
+  }
+
+  &.title_right span {
+    display: inline-block;
+    text-align: left;
+  }
+}

@@ -1,0 +1,60 @@
+@use "variables" as v;
+
+footer {
+  width: 100%;
+  background: #000000;
+  color: #ffffff;
+
+  .icon-pencil {
+    display: none;
+  }
+
+  .left {
+    padding: 0 2%;
+    width: 46%;
+    float: left;
+
+    p {
+      line-height: 1.5;
+    }
+  }
+
+  .inner {
+    max-width: v.$page-width;
+    margin: 0 auto;
+    display: block;
+    padding: 15px 0;
+  }
+
+  .social {
+    float: right;
+    margin-right: 2%;
+
+    a {
+      color: #ffffff;
+    }
+  }
+
+  form {
+    padding: 0 2%;
+    padding: 0 2%;
+    width: 96%;
+    display: inline-block;
+    float: right;
+    width: 46%;
+
+    span {
+      margin-right: 2%;
+    }
+
+    button {
+      float: left;
+      width: 100%;
+    }
+
+    input {
+      float: left;
+      width: 96%;
+    }
+  }
+}

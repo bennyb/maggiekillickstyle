@@ -1,0 +1,162 @@
+@use "variables" as v;
+
+.browsehappy {
+  margin: 0.2em 0;
+  background: #ccc;
+  color: #000;
+  padding: 0.2em 0;
+}
+
+html {
+  height: 100%;
+  font-size: v.$base-size;
+}
+
+body {
+  width: 100%;
+  margin: 0 auto;
+  background: url(/css/img/backgrounds/home_bg.png) left 75px no-repeat #000000;
+  font-family: v.$body-font;
+  background-size: cover;
+  background-attachment: fixed;
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+
+  &.aboutBg {
+    background-image: url(/css/img/backgrounds/aboutus_bg.png);
+  }
+
+  &.faqBg {
+    background-image: url(/css/img/backgrounds/faqs_bg.png);
+  }
+
+  &.testimonialsBg {
+    background-image: url(/css/img/backgrounds/testimonials_bg.png);
+  }
+
+  &.blogBg {
+    background-image: url(/css/img/backgrounds/blog_bg.png);
+  }
+
+  &.contactBg {
+    background-image: url(/css/img/backgrounds/contact_bg.png);
+  }
+
+  &.servicesBg {
+    background-image: url(/css/img/backgrounds/services_bg.png);
+  }
+
+  &.wardrobeBg {
+    background-image: url(/css/img/backgrounds/services_wardrobe_bg.png);
+  }
+
+  &.styleeventsBg {
+    background-image: url(/css/img/backgrounds/services_styleevents_bg.png);
+  }
+
+  &.personalshopBg {
+    background-image: url(/css/img/backgrounds/services_personalshop_bg.png);
+  }
+
+  &.personalshopMenBg {
+    background-image: url(/css/img/backgrounds/services_personalshop_men_bg.png);
+  }
+
+  &.giftserviceBg {
+    background-image: url(/css/img/backgrounds/services_giftservice_bg.png);
+  }
+
+  &.corpworkBg {
+    background-image: url(/css/img/backgrounds/services_corpwork_bg.png);
+  }
+
+  &.clothinglineBg {
+    background-image: url(/css/img/backgrounds/services_clothingline_bg.png);
+  }
+
+  &.bridalBg {
+    background-image: url(/css/img/backgrounds/services_bridal_bg.png);
+  }
+}
+
+#wrapper {
+  max-width: v.$page-width;
+  margin: 0 auto;
+  flex: 1;
+}
+
+img, embed, object, video {
+  max-width: 100%;
+  vertical-align: bottom;
+}
+
+strong {
+  font-weight: 600;
+}
+
+em {
+  font-style: italic;
+}
+
+sup {
+  font-size: 75%;
+}
+
+.copy ul {
+  margin: 0 2em 10px 2em;
+
+  li {
+    list-style-type: disc;
+  }
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: v.$heading-font;
+}
+
+h1 {
+  color: #ffffff;
+  text-transform: uppercase;
+  text-align: center;
+  font-size: 2em;
+}
+
+.contentWrapper h1:first-child {
+  margin: 6.5075921% 0;
+}
+
+h2 {
+  font-size: 2.462em;
+}
+
+p {
+  margin: 0 0 10px;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+a {
+  text-decoration: none;
+
+  &:link {
+    color: v.$red;
+  }
+
+  &:visited {
+    color: v.$red;
+  }
+
+  &:hover {
+    text-decoration: underline;
+    color: v.$red;
+  }
+}
+
+.disclaimer {
+  font-size: 0.83em;
+  font-style: italic;
+  margin: 1.5em 0;
+}

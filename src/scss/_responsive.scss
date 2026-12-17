@@ -1,0 +1,222 @@
+@use "variables" as v;
+@use "mixins";
+
+@media only screen and (min-width: v.$gallery-breakpoint) {
+  #wrapper .gallery.title_right img {
+    width: 25% !important;
+  }
+
+  #wrapper .gallery.title_right span {
+    width: 70%;
+    padding-bottom: 20px;
+  }
+}
+
+@media only screen and (min-width: v.$tablet) {
+  article.small {
+    float: left;
+    width: 25%;
+  }
+
+  article .price {
+    color: #ffffff;
+    width: 6.50759%;
+    padding-bottom: 6.50759%;
+    background: #000000;
+    margin-right: 0;
+    height: 0;
+
+    span {
+      @include mixins.vertical-align;
+      width: 100%;
+      text-align: center;
+    }
+  }
+
+  article.item .copy {
+    padding: 3.2538% 9.21909% 10.84599% 3.2538%;
+  }
+
+  .quote, blockquote {
+    padding: 0;
+
+    p {
+      width: 100%;
+    }
+  }
+
+  article.testimonial .copy, article.item .copy {
+    width: 75%;
+  }
+
+  article h3 {
+    width: 25%;
+  }
+
+  article .price {
+    font-weight: 700;
+  }
+
+  article.blogArticle .header_img {
+    display: block;
+  }
+
+  article.blogArticle .copy {
+    padding: 5%;
+    width: 75%;
+
+    .social_bottom {
+      left: 30%;
+    }
+  }
+
+  article.blogArticle img.max_300 {
+    max-height: 300px;
+    width: auto;
+    float: none;
+    clear: both;
+  }
+
+  article.blogArticle img.max_600 {
+    max-height: 600px;
+    width: auto;
+    float: none;
+    clear: both;
+  }
+
+  article .buttons a:first-child {
+    border-right: 1px solid #000000;
+  }
+
+  article .service_btn, article .testimonial_btn {
+    box-sizing: border-box;
+    width: 50%;
+    float: left;
+    border-bottom: none;
+  }
+
+  .contentRow.signup .icon-pencil {
+    display: inline;
+  }
+
+  .content.sub_nav {
+    width: 75%;
+    padding-left: 5%;
+  }
+
+  #sub_nav {
+    position: static;
+    -o-transition-property: none;
+    -moz-transition-property: none;
+    -ms-transition-property: none;
+    -webkit-transition-property: none;
+    transition-property: none;
+    width: 25%;
+    background-image: none;
+
+    .ic-right-open-mini {
+      display: none;
+    }
+  }
+
+  footer .icon-pencil {
+    display: inline;
+  }
+
+  footer form input {
+    width: 88%;
+    box-sizing: border-box;
+  }
+
+  footer form button {
+    float: right;
+    width: 12%;
+    box-sizing: border-box;
+  }
+}
+
+@media only screen and (min-width: v.$desktop) {
+  h1 {
+    font-size: 2.615em;
+  }
+
+  body {
+    font-size: 100%;
+  }
+
+  header #mobilemenu-btn {
+    display: none;
+  }
+
+  header nav {
+    display: block;
+    top: auto;
+    bottom: 15px;
+    width: auto;
+
+    ul {
+      background: transparent;
+
+      li {
+        width: auto;
+        margin-bottom: 0;
+        font-size: 1em;
+      }
+    }
+  }
+
+  header .contactNav {
+    display: block;
+  }
+
+  .contentWrapper {
+    margin-top: 145px;
+    width: 96%;
+  }
+
+  .content .left {
+    float: left;
+    width: 45%;
+    margin-right: 10%;
+  }
+
+  .content .right {
+    float: left;
+    width: 45%;
+  }
+
+  .contentRow [class^="icon-"], .contentRow [class*=" icon-"] {
+    font-size: 1.5em;
+  }
+
+  .contentRow.contactform .leftCol {
+    padding-left: 4.75em;
+  }
+
+  .contentRow .icon-phone {
+    font-size: 3.5em;
+    margin-left: -2px;
+  }
+
+  .contentRow.signup form {
+    margin-left: 0;
+
+    input {
+      width: 80%;
+    }
+
+    button {
+      width: 15%;
+    }
+  }
+}
+
+@media only screen and (min-width: v.$wide) {
+  article.testimonial .copy, article.item .copy {
+    min-height: 230px;
+  }
+}
+
+@media print, (-o-min-device-pixel-ratio: 5 / 4), (-webkit-min-device-pixel-ratio: 1.25), (min-resolution: 120dpi) {
+  /* Style adjustments for high resolution devices */
+}

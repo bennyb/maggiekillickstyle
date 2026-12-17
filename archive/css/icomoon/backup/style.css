@@ -1,0 +1,55 @@
+@font-face {
+	font-family: 'icomoon';
+	src:url('fonts/icomoon.eot?-xbph1f');
+	src:url('fonts/icomoon.eot?#iefix-xbph1f') format('embedded-opentype'),
+		url('fonts/icomoon.woff?-xbph1f') format('woff'),
+		url('fonts/icomoon.ttf?-xbph1f') format('truetype'),
+		url('fonts/icomoon.svg?-xbph1f#icomoon') format('svg');
+	font-weight: normal;
+	font-style: normal;
+}
+
+[class^="icon-"], [class*=" icon-"] {
+	font-family: 'icomoon';
+	speak: none;
+	font-style: normal;
+	font-weight: normal;
+	font-variant: normal;
+	text-transform: none;
+	line-height: 1;
+
+	/* Better Font Rendering =========== */
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+.icon-MK_Icons_facebook:before {
+	content: "\e600";
+}
+.icon-MK_Icons_gplus:before {
+	content: "\e601";
+}
+.icon-MK_Icons_linkedin:before {
+	content: "\e602";
+}
+.icon-MK_Icons_twitter:before {
+	content: "\e603";
+}
+.icon-MK_Icons_email:before {
+	content: "\45";
+}
+.icon-MK_Icons_home:before {
+	content: "\e605";
+}
+.icon-MK_Icons_play:before {
+	content: "\e606";
+}
+.icon-MK_Icons_read:before {
+	content: "\e607";
+}
+.icon-MK_Icons_web:before {
+	content: "\e608";
+}
+.icon-MK_Icons_Phone:before {
+	content: "\54";
+}

@@ -1,0 +1,129 @@
+@use "variables" as v;
+
+#logo {
+  float: left;
+  margin-top: 20px;
+}
+
+#mobilemenu-btn {
+  float: right;
+}
+
+header {
+  font-size: v.$regular;
+  font-family: v.$heading-font;
+  background: #000000;
+  position: fixed;
+  z-index: 100;
+  width: 96.5%;
+  padding: 0 2%;
+  z-index: 9999;
+
+  .inner {
+    max-width: 900px;
+    margin: 0 auto;
+    display: block;
+    padding: 15px 0;
+    position: relative;
+  }
+
+  .contactNav {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 15px;
+    width: 100%;
+    text-align: right;
+
+    a {
+      color: v.$grey;
+      transition: color 0.5s ease;
+
+      &:hover {
+        text-decoration: none;
+        color: v.$red;
+      }
+
+      span {
+        padding: 0 1%;
+        vertical-align: middle;
+      }
+    }
+
+    .social a {
+      font-size: 13px;
+
+      &:hover {
+        text-decoration: none;
+        color: #ffffff;
+      }
+    }
+  }
+
+  nav {
+    display: none;
+    float: right;
+    width: 100%;
+    right: 0;
+    text-transform: uppercase;
+    position: absolute;
+    top: 84px;
+
+    ul {
+      background: #000000;
+    }
+
+    li {
+      display: inline-block;
+      color: #ffffff;
+      margin-left: 1em;
+      width: 100%;
+      margin-bottom: 1em;
+      font-size: 1em;
+
+      a, a:link, a:visited {
+        transition: color 0.5s ease;
+        color: inherit;
+      }
+
+      a:hover, &.active a {
+        color: v.$red;
+        text-decoration: none;
+      }
+    }
+  }
+}
+
+#sub_nav {
+  box-sizing: border-box;
+  width: 35%;
+  float: left;
+  background: url(/css/img/keyboard-arrow-right.svg) v.$red right center no-repeat;
+  padding: 2.5% 5% 5% 2.5%;
+  position: absolute;
+  text-transform: uppercase;
+  left: -30%;
+  -webkit-transition: all 0.5s ease-out;
+
+  &.open {
+    left: 0;
+    background: url(/css/img/keyboard-arrow-left.svg) v.$red right center no-repeat;
+  }
+
+  .open_sub {
+    display: block;
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 15%;
+    height: 100%;
+  }
+
+  a:link, a:visited {
+    color: #ffffff;
+  }
+
+  .active {
+    font-weight: bold;
+  }
+}

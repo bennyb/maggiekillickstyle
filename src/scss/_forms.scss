@@ -1,0 +1,127 @@
+@use "variables" as v;
+
+::-webkit-input-placeholder {
+  color: v.$grey;
+}
+
+:-moz-placeholder {
+  color: v.$grey;
+}
+
+::-moz-placeholder {
+  color: v.$grey;
+}
+
+:-ms-input-placeholder {
+  color: v.$grey;
+}
+
+.form_container {
+  margin-top: 1.5em;
+
+  p {
+    font-size: 14px;
+    font-size: 1.1rem;
+  }
+}
+
+form input.error {
+  border: 1px solid v.$red;
+}
+
+form .error {
+  color: v.$red;
+}
+
+form input, form select, form textarea {
+  border: 0;
+  padding: 2%;
+  border-radius: 0;
+}
+
+form button {
+  width: 100%;
+  margin: 20px 0;
+}
+
+form button {
+  width: 12%;
+  border: 0;
+  color: #fff;
+  background: v.$red;
+  padding: 2%;
+  margin: 0;
+}
+
+.contentRow form {
+  padding: 0;
+  font-size: 14px;
+  font-size: 1rem;
+
+  input, textarea {
+    width: 96%;
+    margin-bottom: 0.625em;
+    border: 1px solid v.$border;
+  }
+
+  textarea {
+    height: 100px;
+  }
+
+  select {
+    margin-bottom: 0.625em;
+    width: 100%;
+    background: #ffffff;
+    color: v.$grey;
+    height: 2.5em;
+  }
+
+  button {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+.signup form {
+  line-height: 3.5em;
+
+  input {
+    margin-bottom: 0;
+    width: 96%;
+    float: left;
+  }
+
+  button {
+    float: left;
+  }
+}
+
+form .notes {
+  float: right;
+  font-size: 10px;
+}
+
+form .success {
+  color: green;
+}
+
+#contact_fancybox2 h1 {
+  color: #000000;
+  margin-bottom: 20px;
+}
+
+#contact_fancybox2.contentRow {
+  background: none;
+
+  input, select {
+    border: 1px solid v.$grey;
+    background: none;
+  }
+
+  select {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    width: 100%;
+  }
+}

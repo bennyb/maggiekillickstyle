@@ -1,0 +1,207 @@
+@use "variables" as v;
+
+.img_center {
+  text-align: center;
+
+  > img, > a {
+    width: 65%;
+    float: none;
+    display: inline-block;
+    margin-bottom: 10px;
+  }
+
+  span {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 15px;
+  }
+
+  img.max_150 {
+    max-height: 150px;
+    width: auto !important;
+    float: none;
+    clear: both;
+  }
+
+  img.max_100 {
+    max-height: 150px;
+    width: auto !important;
+    float: none;
+    clear: both;
+  }
+}
+
+.contentWrapper {
+  width: 100%;
+  margin: 0 auto;
+  margin-top: 100px;
+  font-size: v.$content-size;
+  line-height: 1.5;
+
+  .home & {
+    padding-top: 16.9197396%;
+  }
+
+  img {
+    margin-bottom: 1em;
+  }
+
+  article img {
+    margin-bottom: 0;
+  }
+}
+
+.content {
+  background: v.$panel;
+  padding: 7.2916666% 10.4166666%;
+
+  h1, h2 {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-family: v.$body-font;
+  }
+
+  .contactTpl & {
+    padding: 7.2916666%;
+  }
+
+  &.sub_nav {
+    float: left;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 2.5% 5% 2.5% 7.5%;
+    margin-bottom: 1em;
+  }
+}
+
+.contentRow {
+  padding: 2.7115%;
+  background: v.$panel;
+  margin-bottom: 1em;
+  font-size: v.$regular;
+
+  [class^="icon-"], [class*=" icon-"] {
+    padding-right: 0.568em;
+    vertical-align: middle;
+    font-size: v.$regular;
+    color: v.$red;
+    width: 1em;
+    display: inline-block;
+    text-align: center;
+  }
+
+  .icon-email {
+    margin-right: 0.08em;
+  }
+
+  p {
+    margin-bottom: 1.5em;
+  }
+
+  &.signup p {
+    margin-bottom: 0;
+  }
+
+  &.signup .icon-pencil {
+    display: none;
+  }
+
+  &.contactform strong {
+    color: v.$red;
+  }
+
+  &.contactform .leftCol {
+    box-sizing: border-box;
+    position: relative;
+    padding-left: 1.5em;
+  }
+
+  &.contactform [class^="icon-"], &.contactform [class*=" icon-"] {
+    position: absolute;
+    left: 0;
+    top: 0;
+  }
+
+  .icon-phone {
+    font-size: v.$regular;
+    width: 0.786em;
+  }
+
+  .address strong {
+    line-height: 1.5;
+  }
+
+  .address p {
+    float: left;
+  }
+
+  .address span {
+    float: left;
+  }
+
+  .leftCol {
+    float: left;
+    width: 45%;
+  }
+
+  .rightCol {
+    float: left;
+    width: 50%;
+    margin-left: 5%;
+  }
+
+  &.signup {
+    color: v.$red;
+  }
+}
+
+.quote, blockquote {
+  quotes: initial;
+
+  .home & {
+    display: inline-block;
+    text-transform: uppercase;
+    text-align: right;
+    width: 96%;
+    color: #fff;
+    margin-top: 75px;
+    font-size: v.$regular;
+    font-family: v.$heading-font;
+    padding: 0 2%;
+  }
+
+  .item & {
+    font-size: v.$small;
+    color: v.$red;
+    font-weight: bold;
+    margin-bottom: 1.8em;
+  }
+
+  p {
+    width: 100%;
+    line-height: 1.5;
+
+    &:before {
+      content: open-quote;
+    }
+
+    &:after {
+      content: close-quote;
+    }
+  }
+
+  .from, cite {
+    display: inline-block;
+
+    .item & {
+      color: #000000;
+    }
+
+    .home & {
+      width: 100%;
+      font-size: 2.154em;
+      text-align: right;
+    }
+  }
+}

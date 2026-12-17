@@ -81,6 +81,7 @@ body {
 }
 
 #wrapper {
+  width: 100%;
   max-width: v.$page-width;
   margin: 0 auto;
   flex: 1;
@@ -103,11 +104,37 @@ sup {
   font-size: 75%;
 }
 
-.copy ul {
-  margin: 0 2em 10px 2em;
+.copy {
+  ul {
+    margin: 0 2em 10px 2em;
 
-  li {
-    list-style-type: disc;
+    li {
+      list-style-type: disc;
+      margin-bottom: 3px;
+    }
+
+    ul {
+      margin-bottom: 0;
+
+      li {
+        list-style-type: none;
+
+        &:before {
+          content: "-";
+          margin-left: -10px;
+          padding-right: 10px;
+        }
+      }
+    }
+  }
+
+  ol {
+    list-style: decimal;
+    margin: 10px;
+
+    li {
+      margin-bottom: 5px;
+    }
   }
 }
 

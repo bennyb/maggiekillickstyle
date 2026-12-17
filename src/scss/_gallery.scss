@@ -2,8 +2,16 @@
 
 #wrapper .gallery {
   margin-top: 2%;
-  display: inline-block;
+  margin-bottom: 2%;
+  display: flex;
+  justify-content: space-around;
   width: 100%;
+
+  &.align--center {
+    margin-bottom: 2%;
+    display: flex;
+    justify-content: center;
+  }
 
   > img, > a {
     display: inline-block;
@@ -26,7 +34,7 @@
   span {
     font-weight: bold;
     display: block;
-    margin-bottom: 15px;
+    margin-bottom: 0;
   }
 
   &.treble img {
@@ -68,5 +76,52 @@
   &.title_right span {
     display: inline-block;
     text-align: left;
+  }
+
+  &.double > div, &.double > a {
+    width: 48%;
+    margin-right: 2%;
+    float: left;
+    text-align: center;
+  }
+}
+
+.gallery.title_top > div {
+  display: flex;
+  flex-direction: column;
+
+  img, a {
+    order: 2;
+  }
+}
+
+.gallery__grid {
+  display: grid;
+  margin-bottom: 2%;
+  gap: 1rem;
+
+  &.double {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  &.treble {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  &--border {
+    border: 5px solid v.$red;
+    padding: 10px;
+  }
+
+  img {
+    padding-bottom: 0 !important;
+  }
+
+  &--spare-1 .item:last-child:nth-child(3n + 1) {
+    grid-column: 2;
+  }
+
+  &--spare-2 .item:last-child:nth-child(3n + 1) {
+    grid-column: 1;
   }
 }

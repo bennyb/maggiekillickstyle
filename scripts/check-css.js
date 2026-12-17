@@ -21,13 +21,33 @@ function rules(file) {
     },
   );
 
-  // Normalise CSS spelling and compare in order, including fallback declarations.
+  // Normalise CSS spelling before comparing the declarations.
   const normalised = compileString(css, { syntax: "css", style: "compressed" });
-  return postcss.parse(normalised.css).nodes.map((node) => node.toString());
+  return postcss.parse(normalised.css).nodes;
 }
 
-const expected = [...rules(normalize), ...rules(original)];
-for (const file of [output, minified]) {
-  assert.deepEqual(rules(file), expected, file.pathname + " differs from the recovered stylesheets");
+const inline = rules(new URL("inline.css", original));
+const migrated = new Set(inline.filter(node => node.type === "rule").map(node => node.selector));
+
+// Template rules now live alongside their components. Compare their final
+// declarations by selector, preserving the order of other rules and media queries.
+function snapshot(nodes) {
+  const ordered = [];
+  const components = new Map();
+  for (const node of nodes) {
+    if (!migrated.has(node.selector)) {
+      ordered.push(node.toString());
+      continue;
+    }
+    for (const declaration of node.nodes) {
+      components.set(node.selector + " | " + declaration.prop, declaration.toString());
+    }
+  }
+  return { ordered, components };
 }
-console.log("Both CSS builds match Normalize followed by the site styles. Verified %d asset URLs.", assets.size);
+
+const expected = snapshot([...rules(normalize), ...rules(original), ...inline]);
+const built = rules(output);
+assert.deepEqual(snapshot(built), expected, "CSS differs from the recovered stylesheets and template styles");
+assert.deepEqual(rules(minified).map(String), built.map(String), "Minified CSS differs from main.css");
+console.log("Both CSS builds include the recovered template styles. Verified %d asset URLs.", assets.size);

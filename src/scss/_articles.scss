@@ -290,6 +290,11 @@ article {
       @include mixins.vertical-align;
       left: 0;
       padding: 0 2%;
+
+      a, a:hover {
+        text-decoration: none;
+        color: white !important;
+      }
     }
   }
 
@@ -331,7 +336,7 @@ article {
 
       .social {
         position: absolute;
-        top: 0.5%;
+        top: 10px;
         right: 5%;
       }
 

@@ -1,0 +1,264 @@
+/* Production template styles before migration into Sass. */
+#wrapper {
+  width: 100%;
+}
+
+.copy ul li {
+  margin-bottom: 3px;
+}
+
+.copy ul ul {
+  margin-bottom: 0;
+}
+
+.copy ul ul li {
+  list-style-type: none;
+}
+
+.copy ul ul li:before {
+  content: "-";
+  margin-left: -10px;
+  padding-right: 10px;
+}
+
+#wrapper .gallery.align--center {
+  margin-bottom: 2%;
+  display: flex;
+  justify-content: center;
+}
+
+#wrapper .gallery.double > div, #wrapper .gallery.double > a {
+  width: 48%;
+  margin-right: 2%;
+  float: left;
+  text-align: center;
+}
+
+#wrapper .gallery {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 2%;
+}
+
+article h3 span a, article h3 span a:hover {
+  text-decoration: none;
+  color: white !important;
+}
+
+.img_center > a {
+  width: 100%;
+}
+
+article.testimonial .buttons {
+  width: 25%;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  z-index: 5;
+}
+
+article.testimonial .service_btn {
+  border-right: 0 !important;
+  width: 100%;
+  background: none;
+}
+
+.u-standout {
+  color: #c21a1c !important;
+}
+
+.u-standout--box {
+  border: 5px solid #c21a1c;
+  padding: 20px;
+  margin-bottom: 10px;
+}
+
+.u-standout--brd {
+  padding-bottom: 0 !important;
+  margin-bottom: 10px !important;
+  border: 3px solid #c21a1c;
+}
+
+#wrapper .gallery span {
+  margin-bottom: 0;
+}
+
+article.blogArticle .copy .social {
+  top: 10px;
+}
+
+.u-txt-center {
+  text-align: center;
+}
+
+.copy ol {
+  list-style: decimal;
+  margin: 10px;
+}
+
+.copy ol li {
+  margin-bottom: 5px;
+}
+
+.gallery__grid {
+  display: grid;
+  margin-bottom: 2%;
+  gap: 1rem;
+}
+
+.gallery__grid.double {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.gallery__grid.treble {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.gallery__grid--border {
+  border: 5px solid #c21a1c;
+  padding: 10px;
+}
+
+.gallery__grid img {
+  padding-bottom: 0 !important;
+}
+
+.gallery__grid--spare-1 .item:last-child:nth-child(3n+1) {
+  grid-column: 2;
+}
+
+.gallery__grid--spare-2 .item:last-child:nth-child(3n+1) {
+  grid-column: 1;
+}
+
+.testimonial-card {
+  position: relative;
+  background-color: #ffffff;
+  padding: 25px 15px 25px 50px;
+  margin-bottom: 15px;
+  border: 1px solid #eee;
+  border-left: 5px solid #cc0000;
+  display: block;
+  text-align: left;
+  transition: box-shadow 0.3s ease;
+}
+
+.quote-icon {
+  font-size: 3em;
+  color: #cc0000;
+  line-height: 0.5;
+  margin: 0 0 2px 0;
+  font-family: serif;
+  display: block;
+  position: absolute;
+  left: 10px;
+}
+
+.quote-text {
+  font-style: italic;
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 15px;
+  font-family: Georgia, serif;
+}
+
+.customer-info {
+  margin-top: 15px;
+  border-top: 1px dashed #eee;
+  padding-top: 15px;
+}
+
+.customer-name {
+  font-weight: 700;
+  color: #000;
+  margin: 0 0 5px 0;
+  font-size: 1em;
+}
+
+.customer-title {
+  color: #777;
+  margin: 0;
+  font-size: 0.9em;
+}
+
+@media (max-width: 600px) {
+  .testimonial-card {
+    padding: 20px 25px;
+    margin-bottom: 20px;
+  }
+}
+.purchase-box {
+  max-width: 420px;
+  padding-left: 3rem;
+  border-left: 1px solid rgba(0, 0, 0, 0.15);
+}
+
+.purchase-box h3 {
+  margin: 0 0 1.5rem;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.purchase-box label {
+  display: block;
+  margin-bottom: 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.purchase-box select {
+  width: 100%;
+  height: 40px;
+  padding: 0 1rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid #bdbdbd;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.7);
+  font-size: 1rem;
+}
+
+.purchase-box .buy-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 50px;
+  border: 0;
+  border-radius: 4px;
+  background: #d71914;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.purchase-box .buy-button:hover {
+  text-decoration: none;
+  background: #b81410;
+}
+
+.purchase-box__secure {
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 0.95rem;
+  color: #444;
+}
+
+.copy__btm {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.gallery.title_top > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.gallery.title_top > div img, .gallery.title_top > div a {
+  order: 2;
+}

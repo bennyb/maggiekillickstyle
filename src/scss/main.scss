@@ -15,3 +15,8 @@
 @use "responsive";
 @use "fancybox";
 @use "print";
+
+// These components previously loaded after the main stylesheet.
+@use "utilities";
+@use "testimonials";
+@use "purchase-box";

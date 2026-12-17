@@ -1,0 +1,21 @@
+@use "variables" as v;
+
+.u-standout {
+  color: v.$red !important;
+
+  &--box {
+    border: 5px solid v.$red;
+    padding: 20px;
+    margin-bottom: 10px;
+  }
+
+  &--brd {
+    padding-bottom: 0 !important;
+    margin-bottom: 10px !important;
+    border: 3px solid v.$red;
+  }
+}
+
+.u-txt-center {
+  text-align: center;
+}

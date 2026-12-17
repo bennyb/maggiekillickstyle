@@ -10,6 +10,10 @@
     margin-bottom: 10px;
   }
 
+  > a {
+    width: 100%;
+  }
+
   span {
     font-weight: bold;
     display: block;
@@ -29,6 +33,11 @@
     float: none;
     clear: both;
   }
+}
+
+.copy__btm {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
 }
 
 .contentWrapper {

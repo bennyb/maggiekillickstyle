@@ -1,0 +1,61 @@
+.purchase-box {
+  max-width: 420px;
+  padding-left: 3rem;
+  border-left: 1px solid rgba(0, 0, 0, 0.15);
+
+  h3 {
+    margin: 0 0 1.5rem;
+    font-size: 2rem;
+    font-weight: 700;
+  }
+
+  label {
+    display: block;
+    margin-bottom: 0.75rem;
+    font-size: 0.875rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+
+  select {
+    width: 100%;
+    height: 40px;
+    padding: 0 1rem;
+    margin-bottom: 1.5rem;
+    border: 1px solid #bdbdbd;
+    border-radius: 4px;
+    background: rgba(255, 255, 255, 0.7);
+    font-size: 1rem;
+  }
+
+  .buy-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 50px;
+    border: 0;
+    border-radius: 4px;
+    background: #d71914;
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    cursor: pointer;
+    transition: background 0.2s;
+
+    &:hover {
+      text-decoration: none;
+      background: #b81410;
+    }
+  }
+
+  &__secure {
+    margin-top: 1rem;
+    text-align: center;
+    font-size: 0.95rem;
+    color: #444;
+  }
+}
